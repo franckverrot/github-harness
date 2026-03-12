@@ -1,0 +1,21 @@
+module GitHub exposing (createIssue, listIssues, createPullRequest, listPullRequests, getRepo)
+
+
+createIssue owner repo title body =
+    "stub: createIssue"
+
+
+listIssues owner repo =
+    "stub: listIssues"
+
+
+createPullRequest owner repo title body head base =
+    "stub: createPullRequest"
+
+
+listPullRequests owner repo =
+    "stub: listPullRequests"
+
+
+getRepo owner repo =
+    "stub: getRepo"

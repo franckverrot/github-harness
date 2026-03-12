@@ -1,0 +1,8 @@
+[plugin]
+name = "github"
+version = "0.1.0"
+description = "GitHub API integration for Harness agents"
+
+[[module]]
+name = "GitHub"
+file = "src/GitHub.harness"
